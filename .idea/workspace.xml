@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a3c5c4c0-7656-4f3d-8ba3-e39c9728dca4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/howtosurf/htseffects.js" afterDir="false" />
+    <list default="true" id="a3c5c4c0-7656-4f3d-8ba3-e39c9728dca4" name="Changes" comment="First Upload">
+      <change beforePath="$PROJECT_DIR$/howtosurf/hts.html" beforeDir="false" afterPath="$PROJECT_DIR$/howtosurf/hts.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +37,9 @@
     "accountId": "23f11232-3eaf-4810-9aa9-1a71065502c7"
   }
 }]]></component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -80,8 +81,17 @@
       <option name="presentableId" value="Default" />
       <updated>1771444279051</updated>
       <workItem from="1771444280116" duration="4068000" />
-      <workItem from="1771450128074" duration="4975000" />
+      <workItem from="1771450128074" duration="6024000" />
     </task>
+    <task id="LOCAL-00001" summary="First Upload">
+      <option name="closed" value="true" />
+      <created>1771455375763</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1771455375763</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -97,5 +107,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First Upload" />
+    <option name="LAST_COMMIT_MESSAGE" value="First Upload" />
   </component>
 </project>
