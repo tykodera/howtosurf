@@ -4,11 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a3c5c4c0-7656-4f3d-8ba3-e39c9728dca4" name="Changes" comment="First Upload" />
+    <list default="true" id="a3c5c4c0-7656-4f3d-8ba3-e39c9728dca4" name="Changes" comment="Second Upload">
+      <change beforePath="$PROJECT_DIR$/howtosurf/hts.html" beforeDir="false" afterPath="$PROJECT_DIR$/howtosurf/hts.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+    </option>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -80,7 +87,7 @@
       <updated>1771444279051</updated>
       <workItem from="1771444280116" duration="4068000" />
       <workItem from="1771450128074" duration="6929000" />
-      <workItem from="1771457560078" duration="315000" />
+      <workItem from="1771457560078" duration="705000" />
     </task>
     <task id="LOCAL-00001" summary="First Upload">
       <option name="closed" value="true" />
@@ -114,7 +121,39 @@
       <option name="project" value="LOCAL" />
       <updated>1771457569528</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="First Upload">
+      <option name="closed" value="true" />
+      <created>1771457946346</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1771457946346</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Second Upload">
+      <option name="closed" value="true" />
+      <created>1771458124445</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1771458124445</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Second Upload">
+      <option name="closed" value="true" />
+      <created>1771458208567</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1771458208567</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Second Upload">
+      <option name="closed" value="true" />
+      <created>1771458238188</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1771458238188</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -133,6 +172,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="First Upload" />
-    <option name="LAST_COMMIT_MESSAGE" value="First Upload" />
+    <MESSAGE value="Second Upload" />
+    <option name="LAST_COMMIT_MESSAGE" value="Second Upload" />
   </component>
 </project>
